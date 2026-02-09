@@ -1,0 +1,16 @@
+# Byte-compiled / optimised files
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Data outputs
+/data/responses_cleaned.csv
+
+# Reports
+/report/*.pdf
+
+# OS-specific files
+.DS_Store
+Thumbs.db

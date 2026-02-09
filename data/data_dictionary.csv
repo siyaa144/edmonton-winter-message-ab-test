@@ -1,0 +1,21 @@
+column_name,description,type,allowed_values
+id,Unique respondent identifier,integer,1–n
+lives_in_edmonton,"Respondent lives in Edmonton (1=Yes, 0=No)",integer,"0,1"
+winter_driving_frequency,"Frequency of winter driving (1=Daily, 2=Weekly, 3=Rarely, 4=Never)",integer,1–4
+is_student,"Student status (1=Yes, 0=No)",integer,"0,1"
+familiarity_restrictions,Familiarity with parking restrictions (1–5),integer,1–5
+message_version,Survey message version (A or B),string,"A,B"
+clarity_action,Clarity of action (1–5),integer,1–5
+clarity_when,Clarity of timing (1–5),integer,1–5
+clarity_where,Clarity of location (1–5),integer,1–5
+comprehension_correct,"Comprehension correct (1=Correct, 0=Incorrect)",integer,"0,1"
+trust_score,Perceived trustworthiness (1–5),integer,1–5
+fairness_score,Perceived fairness (1–5),integer,1–5
+intention_comply,Intent to comply (1–5),integer,1–5
+non_compliance_reason,"Reason for non-compliance (0=NA, 1=Not needed, 2=Outside area, 3=Not convenient, 4=Other)",integer,0–4
+readability_score,Ease to skim quickly (1–5),integer,1–5
+preferred_channel,"Preferred communication channel (1=Text, 2=Email, 3=App, 4=Signage, 5=Social, 6=Other)",integer,1–6
+confusion_open,Open-ended confusion points,text,Free text
+improvement_suggestion,Open-ended improvement suggestion,text,Free text
+age_range,"Age range (1=18–24, 2=25–34, 3=35–44, 4=45–54, 5=55+)",integer,1–5
+preferred_language,"Preferred language (1=English, 2=French, 3=Other)",integer,1–3
